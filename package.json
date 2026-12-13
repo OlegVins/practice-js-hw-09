@@ -1,14 +1,14 @@
 {
-  "name": "goit-js-hw-template",
+  "name": "practice-js-hw-09",
   "private": true,
   "version": "1.0.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build",
+    "build": "vite build --base=/practice-js-hw-09",
     "preview": "vite preview"
   },
-  "author": "Alexander Repeta <alexander.repeta@gmail.com>",
+  "author": "OlegVins olegvinnickii@gmail.com",
   "license": "ISC",
   "devDependencies": {
     "glob": "^13.0.6",
